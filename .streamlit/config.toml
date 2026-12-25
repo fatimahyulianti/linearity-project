@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#0072B2"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#EEF2F8"
+textColor = "#14213D"
+borderColor = "#DCE3EE"
+baseRadius = "8px"
+showWidgetBorder = true
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+
+[server]
+maxUploadSize = 10
