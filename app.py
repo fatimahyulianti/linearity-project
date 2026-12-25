@@ -20,9 +20,9 @@ TEAM = [
 ]
 
 
-TEAM_CLASS = "Isi class"
-TEAM_MAJOR = "Isi major"
-TEAM_BATCH = "Isi batch"
+TEAM_CLASS = "Class 2"
+TEAM_MAJOR = "Industrial Engineering"
+TEAM_BATCH = "Batch 2025"
 
 
 # ===== 0. DESIGN =====
