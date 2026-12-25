@@ -20,9 +20,9 @@ TEAM = [
 ]
 
 
-TEAM_CLASS = "Class 2"
-TEAM_MAJOR = "Industrial Engineering"
-TEAM_BATCH = "Batch 2025"
+TEAM_CLASS = "Isi class"
+TEAM_MAJOR = "Isi major"
+TEAM_BATCH = "Isi batch"
 
 
 # ===== 0. DESIGN =====
@@ -101,8 +101,7 @@ st.html("""<style>
 
 def team_photo(number, absen):
     """Foto bulat dari folder team/ (foto1.jpg, dst). Kalau belum ada, tampil nomor."""
-    folder = Path(__file__).parent / "team"
-    found = [f for f in folder.glob("*") if f.stem.lower() == f"foto{number}"
+    found = [f for f in Path(__file__).parent.rglob("*") if f.stem.lower() == f"foto{number}"
              and f.suffix.lower() in (".jpg", ".jpeg", ".png")]
     size = (400, 400)
     try:
